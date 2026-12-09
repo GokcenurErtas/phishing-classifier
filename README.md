@@ -32,10 +32,10 @@ Türkçe ve İngilizce e-postaları **phishing / normal (legit)** olarak sınıf
 | Türkçe | 300 | 0.943 | 0.933 | 0.952 | **0.942** |
 
 ### Karışıklık Matrisi
-![Confusion Matrix](results/confusion_matrix.png)
+![Confusion Matrix](confusion_matrix.png)
 
 ### Eğitim Süreci
-![Eğitim Süreci](results/training_curve.png)
+![Eğitim Süreci](training_curve.png)
 
 ## Örnek Tahminler
 | Metin | Tahmin | Güven |
@@ -64,9 +64,8 @@ Türkçe ve İngilizce e-postaları **phishing / normal (legit)** olarak sınıf
 ```
 phishing-classifier/
 ├── phishing_classifier.ipynb   # Tüm kod (veri hazırlama, çeviri, eğitim, değerlendirme, demo)
-├── results/
-│   ├── report.txt              # Sınıflandırma raporu (genel / EN / TR)
-│   ├── confusion_matrix.png
-│   └── training_curve.png
+├── confusion_matrix.png        # Test seti karışıklık matrisi (genel / EN / TR)
+├── training_curve.png          # Eğitim ve doğrulama kaybı grafiği
+├── LICENSE                     # MIT lisansı
 └── README.md
 ```
